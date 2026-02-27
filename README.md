@@ -48,7 +48,7 @@ pip install pandas scikit-learn
 Run the classification script:
 
 Bash
-python task3_cuisine_classification.py
+python app.py
 📊 Performance Results
 The model achieved a significant Accuracy Score (dependent on the specific run, typically around 70-80% for primary cuisine prediction), demonstrating its ability to find patterns between pricing/rating and the style of food offered.
 
